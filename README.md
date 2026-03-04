@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="mailto:your@email.com">📧 Email</a> &nbsp;|&nbsp;
-  <a href="https://linkedin.com/in/yourprofile">💼 LinkedIn</a> &nbsp;|&nbsp;
-  <a href="https://yourportfolio.com">🌐 Portfolio</a>
+  <a href="mailto:shivamjpandey922@gmail.com">📧 Email</a> &nbsp;|&nbsp;
+  <a href="www.linkedin.com/in/shivam-pandey-4601422b2">💼 LinkedIn</a> &nbsp;|&nbsp;
+  <a href="https://leetcode.com/u/Shivam_pandey26/">🌐 LeetCode</a>
 </p>
 
 ---
@@ -54,9 +54,9 @@ I care deeply about writing code that is not just functional, but **structured, 
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shivampandey&show_icons=true&theme=default&hide_border=true" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=shivam-pandey123-coder&show_icons=true&theme=default&hide_border=true" height="160"/>
   &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivampandey&layout=compact&theme=default&hide_border=true" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivam-pandey123-coder&layout=compact&theme=default&hide_border=true" height="160"/>
 </p>
 
 ---
